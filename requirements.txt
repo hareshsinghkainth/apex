@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+dotenv
+colorlog
+toml
+pydantic-settings
+python-dotenv
+httpx
+pydantic
