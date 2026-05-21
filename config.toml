@@ -6,7 +6,7 @@ uvicorn_log_level = "info"
 
 [log]
 log_level = "debug"
-log_file = "dyno.log"
+log_file = "apex.log"
 log_max_bytes = 10485760
 log_backup_count = 5
 log_retention_days = 14
